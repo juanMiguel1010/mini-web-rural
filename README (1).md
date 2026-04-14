@@ -41,4 +41,5 @@ No necesita instalación ni servidor.
 
 ## Autor
 
-Samuel Riaza Ospina
+Juan Miguel Cuervo
+
